@@ -1,0 +1,107 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#FFFFFF"
+    tools:context=".Onboarding">
+
+    <androidx.constraintlayout.widget.Guideline
+        android:id="@+id/g_55"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        app:layout_constraintGuide_percent="0.50" />
+
+    <com.google.android.material.imageview.ShapeableImageView
+        android:id="@+id/obnboard_image"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:adjustViewBounds="true"
+        android:scaleType="centerCrop"
+        android:src="@drawable/elegant_background_mandala"
+        app:layout_constraintBottom_toTopOf="@id/g_55"
+        app:layout_constraintTop_toTopOf="parent"
+        app:shapeAppearanceOverlay="@style/BottomRadiusImage"/>
+
+    <TextView
+        android:id="@+id/tvBrandName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="BATIK\nNUSANTARA"
+        android:textColor="@color/white"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:gravity="center"
+        android:fontFamily="serif"
+        android:letterSpacing="0.1"
+        app:layout_constraintBottom_toBottomOf="@+id/obnboard_image"
+        app:layout_constraintEnd_toEndOf="@+id/obnboard_image"
+        app:layout_constraintStart_toStartOf="@+id/obnboard_image"
+        app:layout_constraintTop_toTopOf="@+id/obnboard_image"
+        app:layout_constraintVertical_bias="0.75" />
+
+    <TextView
+        android:id="@+id/tvTitleOnboard"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Warisan Budaya Kita"
+        android:layout_marginTop="24dp"
+        android:textSize="32sp"
+        android:textStyle="bold"
+        android:textFontWeight="700"
+        android:fontFamily="serif"
+        android:textColor="@color/primary"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toTopOf="@+id/g_55"/>
+
+    <View
+        android:id="@+id/lineUnderline"
+        android:layout_width="0dp"
+        android:layout_height="6dp"
+        android:layout_marginTop="4dp"
+        android:background="@drawable/bg_curved"
+        app:layout_constraintStart_toStartOf="@+id/tvTitleOnboard"
+        app:layout_constraintEnd_toEndOf="@+id/tvTitleOnboard"
+        app:layout_constraintTop_toBottomOf="@+id/tvTitleOnboard" />
+
+    <TextView
+        android:id="@+id/tvDescription"
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        android:layout_marginStart="40dp"
+        android:layout_marginEnd="40dp"
+        android:fontFamily="serif"
+        android:gravity="center"
+        android:lineSpacingExtra="8dp"
+        android:layout_marginTop="14dp"
+        android:text="Temukan makna mendalam\ndi balik motif batik\nNusantara."
+        android:textColor="@color/black"
+        android:textSize="20sp"
+        android:textStyle="italic"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintHorizontal_bias="1.0"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintTop_toBottomOf="@+id/lineUnderline"/>
+
+    <com.google.android.material.button.MaterialButton
+        android:id="@+id/btnStart"
+        android:layout_width="0dp"
+        android:layout_height="64dp"
+        android:layout_marginStart="16dp"
+        android:layout_marginEnd="16dp"
+        android:layout_marginBottom="24dp"
+        android:backgroundTint="@color/primary"
+        android:text="Start Now!"
+        android:fontFamily="sans-serif"
+        android:textAllCaps="false"
+        android:textSize="24sp"
+        app:cornerRadius="16dp"
+        app:layout_constraintBottom_toBottomOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
